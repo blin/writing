@@ -1,5 +1,5 @@
 # TODO: split build from serve
-FROM alpine:3.22
+FROM alpine:3.25
 
 RUN apk add --no-cache hugo caddy
 
